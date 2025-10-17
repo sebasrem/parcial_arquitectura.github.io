@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arquitectura Empresarial - Banco FinanzasPlus</title>
+  <style>
+    :root {
+      --color-bg: #f5f7fa;
+      --color-text: #0a192f;
+      --color-accent: #64ffda;
+      --color-card: #fff;
+    }
+
+    [data-theme="dark"] {
+      --color-bg: #0a192f;
+      --color-text: #e6f1ff;
+      --color-accent: #64ffda;
+      --color-card: #112240;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.7;
+      overflow-x: hidden;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(10, 25, 47, 0.97);
+      color: #fff;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    }
+
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      max-width: 1200px; margin: auto; padding: 1rem 2rem;
+    }
+
+    nav h1 { font-size: 1.5rem; color: var(--color-accent); font-weight: 600; }
+
+    nav ul { display: flex; list-style: none; gap: 1.5rem; }
+    nav ul li a {
+      color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s;
+    }
+    nav ul li a:hover { color: var(--color-accent); }
+
+    #themeToggle {
+      background: none;
+      border: 2px solid var(--color-accent);
+      border-radius: 20px;
+      color: var(--color-accent);
+      padding: 0.3rem 0.8rem;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+    #themeToggle:hover {
+      background: var(--color-accent);
+      color: #0a192f;
+    }
+
+    section {
+      padding: 6rem 2rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid var(--color-accent);
+      padding-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .content {
+      max-width: 1000px;
+      text-align: justify;
+      margin-top: 1.5rem;
+      background: var(--color-card);
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 2rem;
+      transition: transform 0.3s ease-in-out;
+    }
+    .content:hover { transform: scale(1.01); }
+
+    #inicio {
+      background: linear-gradient(to right, #0a192f, #112240);
+      color: #fff;
+      text-align: center;
+    }
+
+    #inicio h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--color-accent);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.5rem;
+      background-color: var(--color-accent);
+      color: #0a192f;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #0a192f;
+      color: var(--color-accent);
+      transform: scale(1.05);
+    }
+
+    .img-container {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .img-container img {
+      max-width: 90%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background: #0a192f;
+      color: var(--color-accent);
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Banco FinanzasPlus</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#archimate">Diagrama ArchiMate</a></li>
+        <li><a href="#mapa-ti">Mapa TI</a></li>
+        <li><a href="#analisis">Análisis TOGAF</a></li>
+        <li><a href="#conclusiones">Conclusiones</a></li>
+        <li><a href="#referencias">Referencias</a></li>
+      </ul>
+      <button id="themeToggle">Modo Oscuro</button>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Arquitectura Empresarial del Banco FinanzasPlus</h2>
+    <p>
+      El presente trabajo tiene como propósito representar la arquitectura empresarial del Banco FinanzasPlus mediante la aplicación de dos enfoques complementarios: el diagrama ArchiMate y el mapa de Tecnologías de la Información (TI). A través de estos modelos se busca evidenciar la alineación entre los objetivos estratégicos del negocio, los procesos operativos y las soluciones tecnológicas que los respaldan.
+    </p>
+    <p>
+      El diagrama ArchiMate permite visualizar de forma estructurada las tres capas fundamentales Negocio, Aplicaciones y Tecnología, mostrando la relación directa entre los actores del banco, los sistemas de información y la infraestructura que los soporta. Por su parte, el mapa de TI ofrece una visión de alto nivel que integra todos los componentes tecnológicos y organizacionales dentro de un marco estratégico, resaltando la coherencia, escalabilidad y seguridad del entorno digital del banco.
+    </p>
+    <p>
+      En conjunto, ambos modelos proporcionan una comprensión clara del ecosistema empresarial del Banco FinanzasPlus, demostrando cómo la arquitectura tecnológica contribuye al cumplimiento de los objetivos institucionales y al fortalecimiento de la experiencia del cliente en el ámbito financiero.
+    </p>
+    <a href="#archimate" class="btn">Explorar Proyecto</a>
+  </section>
+
+  <section id="archimate">
+    <h2 class="section-title">Diagrama ArchiMate</h2>
+    <div class="content">
+      <p>
+        El diagrama ArchiMate del Banco FinanzasPlus representa de manera estructurada la arquitectura empresarial dividida en tres capas principales: Negocio, Aplicaciones y Tecnología. Cada una de ellas se encuentra interrelacionada, mostrando cómo los procesos del negocio son soportados por los sistemas informáticos y la infraestructura tecnológica.
+      </p>
+      <p>
+        En la capa de negocio se identifican los principales actores que intervienen en las operaciones bancarias: el cliente, el cajero y el asesor financiero. Estos actores participan en procesos clave como la apertura de cuentas, la solicitud de créditos y la atención al cliente, que a su vez se derivan en servicios como el servicio bancario al crédito y el servicio de gestión de créditos. Esta capa refleja cómo las funciones del negocio se orientan a satisfacer las necesidades de los clientes y mantener una operación eficiente.
+      </p>
+      <p>
+        La capa de aplicaciones agrupa los sistemas que permiten la automatización y gestión de los procesos anteriores. Entre ellos se encuentran el Sistema de Banca en Línea, que brinda servicios digitales al cliente; el Sistema de Gestión de Créditos, que administra el proceso crediticio; y el CRM de Atención al Cliente, que centraliza la información y comunicación con los usuarios. Las relaciones de tipo serving y assignment muestran cómo cada sistema respalda los servicios de negocio y cómo se distribuyen las funciones entre las aplicaciones.
+      </p>
+      <div class="img-container">
+        <img src="diagrama-archimate.png" alt="Diagrama ArchiMate del Banco" />
+      </div>
+    </div>
+  </section>
+
+  <section id="mapa-ti">
+    <h2 class="section-title">Mapa de Arquitectura de TI</h2>
+    <div class="content">
+      <p>
+        El mapa de TI del Banco FinanzasPlus muestra una visión arquitectónica de alto nivel que integra los componentes de negocio, aplicaciones e infraestructura tecnológica dentro de un marco estratégico de Tecnologías de la Información. Este mapa permite evidenciar cómo las soluciones tecnológicas implementadas en el banco están alineadas con los objetivos organizacionales y operativos.
+      </p>
+      <p>
+        En la capa de negocio, se destacan los mismos actores identificados en el modelo ArchiMate: cliente, cajero y asesor financiero, quienes representan los puntos de interacción principales con los servicios del banco. A partir de ellos se estructuran los procesos de banca en línea, gestión de créditos, atención al cliente y gestión financiera, los cuales conforman la base del funcionamiento institucional.
+      </p>
+      <p>
+        La capa de aplicaciones está compuesta por sistemas integrados como el Sistema de Banca Online, el Sistema de Gestión de Créditos, el CRM de Cliente y el ERP Financiero, que se comunican entre sí mediante un API Gateway. Este componente es el eje central de interoperabilidad que garantiza el intercambio seguro y eficiente de datos entre las distintas plataformas, evitando duplicidades y mejorando la coordinación interna.
+      </p>
+      <p>
+        En la capa tecnológica se detallan los elementos que sustentan el funcionamiento de las aplicaciones. Entre ellos se encuentran los servidores, la base de datos Oracle, el almacenamiento SAN/NAS, el firewall/VPN y la plataforma AWS. Esta infraestructura híbrida permite mantener altos estándares de disponibilidad, seguridad y rendimiento, asegurando la continuidad de los servicios críticos del banco.
+      </p>
+      <div class="img-container">
+        <img src="mapa-ti.png" alt="Mapa de Arquitectura de TI del Banco" />
+      </div>
+    </div>
+  </section>
+
+  <section id="analisis">
+    <h2 class="section-title">Análisis Descriptivo (TOGAF ADM y Trazabilidad)</h2>
+    <div class="content">
+      <p>
+        Durante esta sesión se realiza un repaso general de los marcos de trabajo TOGAF y ArchiMate, aplicados al caso del Banco FinanzasPlus. El propósito es comprender cómo ambos modelos se complementan para representar de manera integral la arquitectura empresarial del banco, asegurando la alineación entre los objetivos del negocio y las soluciones tecnológicas que los soportan.
+      </p>
+      <p><strong>TOGAF (The Open Group Architecture Framework)</strong></p>
+      <p>
+        El marco TOGAF se basa en el método ADM (Architecture Development Method), el cual guía la creación de una arquitectura empresarial desde la visión estratégica hasta la implementación y el mantenimiento.
+      </p>
+      <ul>
+        <li><strong>Fase A – Visión de Negocio:</strong> Definición del objetivo estratégico de mejorar la experiencia digital del cliente y optimizar los procesos financieros.</li>
+        <li><strong>Fase B – Arquitectura de Negocio:</strong> Identificación de los actores y procesos clave, como el cliente, el cajero y el asesor financiero, junto con los servicios de apertura de cuenta, solicitud de crédito y atención al cliente.</li>
+        <li><strong>Fase C – Arquitectura de Aplicaciones:</strong> Diseño de los sistemas que soportan dichos procesos, entre ellos el Sistema de Banca Online, el Sistema de Gestión de Créditos, el CRM de Clientes y el ERP Financiero.</li>
+        <li><strong>Fase D – Arquitectura Tecnológica:</strong> Descripción de la infraestructura que sostiene la operación del banco, incluyendo servidores, base de datos Oracle, almacenamiento SAN/NAS, firewall/VPN y la plataforma en la nube AWS.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="conclusiones">
+    <h2 class="section-title">Conclusiones</h2>
+    <div class="content">
+      <p>
+        El análisis del diagrama ArchiMate y del mapa de TI del Banco FinanzasPlus evidencia una arquitectura empresarial moderna, integrada y alineada con las necesidades estratégicas del negocio. A través de estos modelos se logró establecer una trazabilidad completa entre las capas de negocio, aplicación y tecnología, lo que permite comprender cómo cada componente contribuye al funcionamiento general del banco.
+      </p>
+      <p>
+        El ArchiMate aporta una visión detallada de los procesos y relaciones operativas, mientras que el mapa de TI consolida una perspectiva global, estratégica y tecnológica que fortalece la toma de decisiones y la gestión institucional. Ambos enfoques se complementan para garantizar la interoperabilidad, la eficiencia y la seguridad de los servicios financieros.
+      </p>
+      <p>
+        En síntesis, el Banco FinanzasPlus cuenta con una arquitectura bien estructurada que integra sus procesos clave con soluciones tecnológicas robustas, seguras y escalables. Este trabajo demuestra que la correcta aplicación de marcos de arquitectura empresarial no solo mejora la gestión interna, sino que también impulsa la transformación digital y la innovación dentro del sector financiero.
+      </p>
+    </div>
+  </section>
+
+  <section id="referencias">
+    <h2 class="section-title">Referencias</h2>
+    <div class="content">
+      <ul>
+        <li>The Open Group. (2018). <em>TOGAF Version 9.2</em>. The Open Group.</li>
+        <li>The Open Group. (2020). <em>ArchiMate 3.1 Specification</em>.</li>
+        <li>ISO/IEC/IEEE 42010:2011. <em>Systems and software engineering — Architecture description</em>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Banco FinanzasPlus | Proyecto Académico de Arquitectura Empresarial</p>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = document.body.getAttribute('data-theme');
+      if (currentTheme === 'dark') {
+        document.body.removeAttribute('data-theme');
+        themeToggle.textContent = 'Modo Oscuro';
+      } else {
+        document.body.setAttribute('data-theme', 'dark');
+        themeToggle.textContent = 'Modo Claro';
+      }
+    });
+  </script>
+</body>
+</html>
